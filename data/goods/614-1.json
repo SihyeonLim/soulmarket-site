@@ -1,0 +1,33 @@
+{
+  "name": "월남관 왕감자채전(베트남)/1KG*5EA(개당250g/4ea-길이20cm)",
+  "market": "0001",
+  "img": "/images/goods/감자채전메인.png",
+  "detail_images": [
+    "/images/goods/감자채전연출1.png",
+    "/images/goods/감자채전연출2.png",
+    "/images/goods/감자채전연출3.png",
+    "/images/goods/감자채전연출4.png",
+    "/images/goods/감자채전연출5.png",
+    "/images/goods/감자채전표기사항상세.png"
+  ],
+  "no": 614,
+  "brand": "월남관",
+  "desc": "[경상북도 칠곡군] (주)소울푸드 베트남 KANGLIN 직수입 제품",
+  "detail": "",
+  "tags": [
+    "감자채전"
+  ],
+  "box": 5,
+  "boxUnit": "봉",
+  "storage": "냉동",
+  "ice": false,
+  "shelf_life": 24,
+  "shelf_life_unit": "개월",
+  "barcode": "8809408-230376",
+  "status": "",
+  "order": 0,
+  "price": null,
+  "was": null,
+  "rate": null,
+  "sold": null
+}
