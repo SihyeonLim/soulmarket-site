@@ -1,0 +1,33 @@
+{
+  "name": "월남관 맷돌식왕녹두전(베트남)/1KG*5EA(개당250g/4ea-길이20cm)",
+  "market": "0001",
+  "img": "/images/goods/녹두연출1.png",
+  "detail_images": [
+    "/images/goods/녹두전표기사항상세.png",
+    "/images/goods/녹두연출2.png",
+    "/images/goods/녹두연출3.png",
+    "/images/goods/녹두연출4.png",
+    "/images/goods/녹두연출5.png",
+    "/images/goods/녹두전표기사항상세.png"
+  ],
+  "no": 1,
+  "brand": "월남관",
+  "desc": "[경상북도 칠곡군] (주)소울푸드 베트남 KANGLIN 직수입 제품",
+  "detail": "",
+  "tags": [
+    "베트남"
+  ],
+  "box": 5,
+  "boxUnit": "봉",
+  "storage": "냉동",
+  "ice": false,
+  "shelf_life": 24,
+  "shelf_life_unit": "개월",
+  "barcode": "8809408-230383",
+  "status": "",
+  "order": 0,
+  "price": null,
+  "was": null,
+  "rate": null,
+  "sold": null
+}
